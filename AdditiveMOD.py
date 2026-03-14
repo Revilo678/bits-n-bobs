@@ -14,5 +14,5 @@ def addMOD():
         print({count})
     elif n > k:
         print({count-1})
-        print({abs(n-k-i)})
+        print({abs(n-(count-1)*i)})
 addMOD()
